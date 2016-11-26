@@ -3,4 +3,4 @@
 * **Assets** - Contains images, and other assets
 * **RelayCommands**
 * **Styles** - Contains styles for XAML elements
-* **View Model** 
+* **ViewModel** 
