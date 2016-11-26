@@ -19,4 +19,3 @@ Here is a pic demonstrating major difference between separated presentation and 
 * **RelayCommands**
 * **Styles** - Contains styles for XAML elements
 * **ViewModel** 
-
